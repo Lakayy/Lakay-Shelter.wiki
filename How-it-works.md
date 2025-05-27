@@ -1,6 +1,4 @@
-**How it works – LakayShelter v1.1**
-
-LakayShelter v1.1 is a Python-based, offline key manager that encrypts and stores seed phrases and private keys locally.
+![Banner](https://github.com/user-attachments/assets/f9a2b412-1ea8-47a4-9a53-2c4a32acb5c5)
 
 ---
 
