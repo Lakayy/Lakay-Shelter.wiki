@@ -24,6 +24,8 @@ On first launch, if no password exists:
 
 Changing the password re-encrypts all stored data.
 
+![0-Password - Copie](https://github.com/user-attachments/assets/ef75d5d6-c2b9-4ce2-b783-2019b83e0a67)
+
 ---
 
 **Folder and File Storage**
@@ -48,7 +50,9 @@ Once authenticated, the program provides a simple console interface where you ca
 - Change your password
 - Exit safely
 
-All interactions are command-line only. No graphical UI is provided.
+![1-Menu](https://github.com/user-attachments/assets/28ef92a4-76a6-44a6-8a46-2679d808f5ce)
+
+All interactions are command-line only. No graphical UI yet.
 
 ---
 
@@ -56,6 +60,12 @@ All interactions are command-line only. No graphical UI is provided.
 
 - Only basic validation is performed (e.g., minimum length)
 - You are responsible for verifying the correctness of each seed or key you enter
+
+![Add seed](https://github.com/user-attachments/assets/4a9af963-6891-4279-9f43-dee2fd293b23)
+
+![Store](https://github.com/user-attachments/assets/29424ef5-06b2-4182-a944-f5b006afbb37)
+
+![Delete](https://github.com/user-attachments/assets/cf927e70-1d92-423c-870c-f3785ed88547)
 
 ---
 
