@@ -1,3 +1,5 @@
+![Banner](https://github.com/user-attachments/assets/f9a2b412-1ea8-47a4-9a53-2c4a32acb5c5)
+
 How it works – LakayShelter v1.2
 
 This page explains how LakayShelter works under the hood and how to make the most of its features.
