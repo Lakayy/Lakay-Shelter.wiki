@@ -43,4 +43,4 @@ For developers and contributors, the wiki also covers:
 
 Stay sovereign. Own your keys.
 
-Version: v1.2
+Version: v2.0.0
